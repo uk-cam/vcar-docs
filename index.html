@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VCar — Wear OS Companion for Volvo Connected Vehicles</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #f1f5f9;
+      --text-muted: #94a3b8;
+      --accent: #38bdf8;
+      --border: #334155;
+    }
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 60px 20px 80px;
+    }
+    .card {
+      background-color: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 36px;
+      box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.3);
+    }
+    h1 {
+      font-size: 2.2rem;
+      margin-top: 0;
+      color: #fff;
+    }
+    .tagline {
+      font-size: 1.15rem;
+      color: var(--accent);
+      margin-bottom: 24px;
+    }
+    p, li {
+      color: var(--text-muted);
+      font-size: 1rem;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    li {
+      margin-bottom: 10px;
+    }
+    .links-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-top: 32px;
+    }
+    @media (max-width: 600px) {
+      .links-grid {
+        grid-template-columns: 1fr;
+      }
+      .card {
+        padding: 24px;
+      }
+    }
+    .link-box {
+      display: block;
+      background: #0f172a;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 20px;
+      text-decoration: none;
+      color: var(--text);
+      transition: all 0.2s ease;
+    }
+    .link-box:hover {
+      border-color: var(--accent);
+      transform: translateY(-2px);
+    }
+    .link-title {
+      font-weight: 600;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+    .link-desc {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin: 0;
+    }
+    footer {
+      margin-top: 40px;
+      font-size: 0.85rem;
+      color: #64748b;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <h1>&#8986; VCar</h1>
+      <div class="tagline">Wear OS Companion App for Volvo Connected Vehicles</div>
+      <p>VCar is an independent Wear OS smartwatch application that enables vehicle owners to check status and control key functions on compatible Volvo connected cars directly from their wrist.</p>
+
+      <h3>Key Features:</h3>
+      <ul>
+        <li><strong>Battery &amp; Range:</strong> View battery state of charge, estimated driving range, and plug-in/charging status at a glance.</li>
+        <li><strong>Lock &amp; Security:</strong> Check door, boot, and window status, and remotely lock or unlock your vehicle.</li>
+        <li><strong>Climate Preconditioning:</strong> View cabin climate status and remotely start or stop preconditioning.</li>
+        <li><strong>Vehicle Location:</strong> View where your car is parked with quick handoff to a maps app.</li>
+        <li><strong>Vehicle Health &amp; Warnings:</strong> Surface alerts such as open doors/boot, tyre pressure warnings, or low washer fluid.</li>
+      </ul>
+
+      <div class="links-grid">
+        <a href="terms.html" class="link-box">
+          <div class="link-title">Terms &amp; Conditions &rarr;</div>
+          <p class="link-desc">Review the terms of service and usage guidelines.</p>
+        </a>
+        <a href="privacy.html" class="link-box">
+          <div class="link-title">Privacy Policy &rarr;</div>
+          <p class="link-desc">Learn how your authentication tokens and telemetry are protected.</p>
+        </a>
+      </div>
+    </div>
+
+    <footer>
+      &copy; 2026 VCar Wear OS App &middot; Independent application for Volvo connected cars
+    </footer>
+  </div>
+</body>
+</html>
